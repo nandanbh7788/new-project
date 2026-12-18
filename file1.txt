@@ -1,2 +1,6 @@
 first line
+<<<<<<< HEAD
 thrid line
+=======
+second line
+>>>>>>> 5b7c575517ee4d17444cf8d4e1e51553e3f1a0c5
